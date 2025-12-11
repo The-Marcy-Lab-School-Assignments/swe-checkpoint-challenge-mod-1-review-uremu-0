@@ -42,11 +42,11 @@ console.log(getLetterGrade(65)); // This should print "Your grade is: F"
 
 **Part A:**
 
-Your response...
+The variable for let is not defined. 
 
 **Part B:**
 
-Your response...
+I would use template literals for string interpelation to define letter.
 
 ---
 
@@ -65,15 +65,20 @@ console.log(originalSettings.volume);
 
 **Part B:** How would you modify the code so that changing `newSettings.volume` does NOT affect `originalSettings.volume`? Write the corrected code below your explanation.
 
+
 ### Response 2
 
 **Part A:**
 
-Your response...
+The integer 75 will be logged into the console. The reason why is because the variable `newSettings` is set to equal to the variable `originalSettings`.
 
 **Part B:**
 
-Your response...
+```js
+const originalSettings = { volume: 50, brightness: 80 };
+const newSettings.volume = 75;
+console.log(originalSettings.volume);
+```
 
 **Corrected Code:**
 
