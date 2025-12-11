@@ -8,13 +8,18 @@ const movies = [
 ];
 
 // Return an array of only movies with box office earnings over $300 million.
-const getBlockbusters = (movies) => {
 
-};
 
 // Return an array of the titles of all movies.
 const getMovieTitles = (movies) => {
+  return movies === 2018;
 
+  /*for (let i = 0; i < movies.length; i++) {
+    const movieTitle = movies.filter
+    return movies[i].title*/
+};
+
+const theseMovies = movies.year(getRecentMovieTitles)
 };
 
 // Return the total box office earnings across all movies.
@@ -24,12 +29,14 @@ const getTotalBoxOffice = (movies) => {
 
 // Return an array of the titles of all movies made in 2018 or later.
 const getRecentMovieTitles = (movies) => {
+  for (let i = 0; i < movies.length; i++) {
+    if (movies.title === year(2018))
+      return movies
+  };
 
-};
-
-module.exports = {
-  getBlockbusters,
-  getMovieTitles,
-  getTotalBoxOffice,
-  getRecentMovieTitles,
-};
+  module.exports = {
+    getBlockbusters,
+    getMovieTitles,
+    getTotalBoxOffice,
+    getRecentMovieTitles,
+  };
